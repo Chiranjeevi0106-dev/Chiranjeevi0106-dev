@@ -1,65 +1,28 @@
-# Hi I'm Sv Chiranjeevi
+# Hi, I'm SV Chiranjeevi
 
-Computer Science Engineering student passionate about full-stack web development and modern technologies.
+I'm a full-stack developer in Bengaluru, a front-end developer intern at MediBuddy, and a B.Tech Computer Science and Engineering student at REVA University, graduating in June 2027.
 
----
+**[Portfolio](https://portfolio-omega-wheat-zffdmgbd8r.vercel.app)** | **[Resume](https://portfolio-omega-wheat-zffdmgbd8r.vercel.app/SV-Chiranjeevi-Resume.pdf)** | **[LinkedIn](https://www.linkedin.com/in/sv-chiranjeevi-a97231291)** | **[Email](mailto:skv.chiranjeevi@gmail.com)**
 
-# Skills
+## Projects
 
-**Web Development**
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[PhishGuard](https://github.com/Chiranjeevi0106-dev/phishguard)** | Checks links and messages for phishing and explains why. 96.1% accuracy on 35,315 test links. | Python, Flask, scikit-learn, Playwright |
+| **[SmartERP](https://github.com/Chiranjeevi0106-dev/SmartERP)** | Billing, GST and stock for small businesses with more than one company. | TypeScript, Next.js, Express, Prisma, PostgreSQL |
+| **[Wanderlust](https://github.com/Chiranjeevi0106-dev/wanderlust-travel-platform)** | Airbnb-style travel listings with photos, reviews and maps. | Node.js, Express, MongoDB, EJS |
+| **[Smart Store](https://github.com/Chiranjeevi0106-dev/smart-store-operations)** | Retail dashboard for shelves, queues and alerts, using simulated data. | React, FastAPI, WebSockets |
+| **[Medicine Search](https://github.com/Chiranjeevi0106-dev/MediBuddy)** | Looks up official US FDA medicine labels. [Try it](https://medi-buddy-opal.vercel.app) | React, Vite, openFDA API |
 
-* HTML
-* CSS
-* JavaScript
-* React
-* Tailwind
+## Skills
 
-**Backend Development**
+- **Languages:** JavaScript, TypeScript, Python, Java, C, SQL
+- **Front end:** React, Next.js, Tailwind CSS, HTML, CSS
+- **Back end:** Node.js, Express, Flask, FastAPI, REST APIs
+- **Databases:** MongoDB, PostgreSQL, SQLite
+- **Machine learning:** scikit-learn
+- **Tools:** Git, GitHub, Docker, Vercel
 
-* Node.js
-* Express.js
-* REST APIs
+## Algorithm practice
 
-**Database**
-
-* MongoDB
-* SQL
-
-**Artificial Intelligence**
-
-* Machine Learning
-* Natural Language Processing
-
-**Tools**
-
-* Git
-* GitHub
-
----
-
-## Featured Project
-
-## Wanderlust – Travel Listing Platform
-
-A full-stack travel listing web application inspired by Airbnb.
-
-**Features**
-
-* User authentication (signup/login)
-* Create and manage travel listings
-* Image upload with cloud storage
-* Reviews and ratings system
-* Interactive maps integration
-
-**Live Demo**
-https://wanderlust-ro2m.onrender.com
-
-**GitHub Repository**
-https://github.com/Chiranjeevi0106-dev/wanderlust-travel-platform
-
----
-
-## Contact
-
-Email: [skv.chiranjeevi@gmail.com](mailto:skv.chiranjeevi@gmail.com)
-
+I keep [130+ solutions in Java](https://github.com/Chiranjeevi0106-dev/leetcode-solutions), sorted by topic.
